@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link
+    rel="stylesheet"
+    href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+    integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm"
+    crossorigin="anonymous"
+  />
+  <title>Task Management System | Elnur Huseynov</title>
+</head>
+
+<body>
+  <div id="todo-container">
+    <!-- Project branding / student info -->
+    <header id="project-header" aria-label="Project information">
+      <div class="project-badge">
+        <span class="badge-dot"></span>
+        <span class="badge-text">University Course Project</span>
+      </div>
+
+      <h1 class="project-title">Task Management System</h1>
+      <!-- Removed Course + Instructor lines as requested -->
+    </header>
+
+    <div id="title">
+      <h3>Today’s Tasks</h3>
+      <span title="Refresh list"><i class="fas fa-sync recycle"></i></span>
+    </div>
+
+    <form class="list-container" id="form" action="#" aria-label="Add a new task">
+      <input type="text" id="list-activity" placeholder="Add a new task (e.g., Finish documentation)..." required />
+      <span class="enter" title="Press Enter to add">&crarr;</span>
+    </form>
+
+    <div id="dynamic-list" aria-live="polite"></div>
+
+    <div class="delete">
+      <button id="remove" type="button">Clear completed tasks</button>
+    </div>
+
+    <!-- Moved 'Developed by...' down here (replacing the old Tip line) -->
+    <footer class="page-footer">
+      <small>Developed by <strong>Elnur Huseynov</strong> — Student No: <strong>161385</strong></small>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
